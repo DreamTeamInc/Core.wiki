@@ -2,5 +2,6 @@
 <p>Для поиска по wiki предлагаю воспользоваться высококлассной поисковой машиной справа (врум-врум).</p>
 
 # Указатели
-1. Home, sweet home - стартовая страница (**you are here**)
-2. meeting NN.NN.NNNN - встречи с отметкой даты по Григорианскому календарю
+1. [Main project's functional](https://github.com/DreamTeamInc/Core/wiki/Main-project's-functional) - основной функционал проекта с описанием и UseCase диаграммой.
+2. Home, sweet home - стартовая страница (**you are here**)
+3. meeting NN.NN.NNNN - встречи с отметкой даты по Григорианскому календарю
